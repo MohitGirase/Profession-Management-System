@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profession Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <link type="image/png" sizes="32x32" rel="icon" href="favicon.png">
+</head>
+<body>
+    <h1 class="header">New Employees</h1>
+    <div class="form-container">
+        <div class="inputs">
+            <div class="input-container" id="name-container" >
+                <label for="name">Enter Name</label>
+                <input type="text" class="input" id="name">
+            </div>
+            <div class="input-container" id="profession-container">
+                <label for="profession">Enter Profession</label>
+                <input type="text" class="input" id="profession">
+            </div>
+            <div class="input-container" id="age-container">
+                <label for="age">Enter Age</label>
+                <input type="number" class="input" id="age" min="1" max="110">
+            </div>
+        </div>
+        <button id="addUserBtn">Add User</button>
+    </div>
+    <div class="employee-list-container" id="employeeListContainer">
+        <h2 class="employee-list-header">Added Employees</h2>
+        <div id="employeeList" class="employee-list">
+            <!-- Employee entries will be added here dynamically -->
+            <p class="default-text">You have 0 Employees.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
